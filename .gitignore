@@ -1,0 +1,50 @@
+# General & OS System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Trash-*
+
+# Temporary & Swap Files (Vim, Editors, OS)
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.netrwhist
+
+# MS Office Temporary Files
+~$*
+.~lock.*#
+
+# IDEs, Editors & AI tools (VS Code, JetBrains, Codex, Cursor)
+.vscode/
+.idea/
+.codex/
+.cursor/
+*.suo
+*.user
+*.userosv
+*.sln
+*.sw?
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/backups/
+.obsidian/plugins/
+
+# Markup Languages (HTML, XML, Markdown)
+*.html.tmp
+*.xml.tmp
+.cache/
+.jekyll-cache/
+.pandoc/
+resources/_gen/
